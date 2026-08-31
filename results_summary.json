@@ -1,0 +1,57 @@
+{
+  "rows": [
+    {
+      "dimension": "coherence",
+      "alpha_intra": 0.553687460590107,
+      "kappa_w_LOO": 0.6191821471570894,
+      "JCI": 0.34283339070213875,
+      "phi": 0.0,
+      "band": "withhold",
+      "kappa_w_crowd_ref": 0.03502983357460465
+    },
+    {
+      "dimension": "consistency",
+      "alpha_intra": 0.7963955469814626,
+      "kappa_w_LOO": 0.9063562786577019,
+      "JCI": 0.7218181043016835,
+      "phi": 0.44363620860336694,
+      "band": "adequate",
+      "kappa_w_crowd_ref": 0.014480092824928237
+    },
+    {
+      "dimension": "fluency",
+      "alpha_intra": 0.587799093059953,
+      "kappa_w_LOO": 0.754093473132921,
+      "JCI": 0.443255459589961,
+      "phi": 0.0,
+      "band": "withhold",
+      "kappa_w_crowd_ref": 0.0276825323027452
+    },
+    {
+      "dimension": "relevance",
+      "alpha_intra": 0.396695782152397,
+      "kappa_w_LOO": 0.5243893490687777,
+      "JCI": 0.20802304298122506,
+      "phi": 0.0,
+      "band": "withhold",
+      "kappa_w_crowd_ref": 0.05740025740025734
+    },
+    {
+      "dimension": "POOLED",
+      "alpha_intra": 0.6952980564004827,
+      "kappa_w_LOO": 0.7616135704608704,
+      "JCI": 0.5295484352696753,
+      "phi": 0.05909687053935064,
+      "band": "hybrid",
+      "kappa_w_crowd_ref": 0.00308524153123102
+    }
+  ],
+  "qtv": {
+    "dT": 127.5,
+    "c": 40.0,
+    "naive": 5100.0,
+    "gated": 301.3940397506883,
+    "JCI": 0.5295484352696753,
+    "phi": 0.05909687053935064
+  }
+}
